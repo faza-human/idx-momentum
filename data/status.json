@@ -1406,6 +1406,19 @@
    ],
    "source": "imq21",
    "yahoo_match": 1.0
+  },
+  "2026-12-15": {
+   "active": 821,
+   "fail": [],
+   "fetched": "2026-12-15T19:15+07:00",
+   "ohlc_ok": 1.0,
+   "prev_match": 1.0,
+   "rows": 930,
+   "skipped_sources": [
+    "idx: https://www.idx.co.id/primary/TradingSummary/GetStockSummary -> HTTP 403"
+   ],
+   "source": "imq21",
+   "yahoo_match": 1.0
   }
  },
  "holidays": [
@@ -1500,13 +1513,6 @@
   "2026-08-25"
  ],
  "runs": [
-  {
-   "at": "2026-11-14T04:40+07:00",
-   "holidays": [],
-   "missing": [],
-   "targets": [],
-   "written": []
-  },
   {
    "at": "2026-11-17T03:29+07:00",
    "holidays": [],
@@ -2003,6 +2009,17 @@
    "missing": [],
    "targets": [],
    "written": []
+  },
+  {
+   "at": "2026-12-15T19:15+07:00",
+   "holidays": [],
+   "missing": [],
+   "targets": [
+    "2026-12-15"
+   ],
+   "written": [
+    "2026-12-15 imq21"
+   ]
   }
  ]
 }
