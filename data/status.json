@@ -1526,13 +1526,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-18T06:11+07:00",
-   "holidays": [],
-   "missing": [],
-   "targets": [],
-   "written": []
-  },
-  {
    "at": "2026-11-19T01:51+07:00",
    "holidays": [],
    "missing": [],
@@ -2024,6 +2017,13 @@
   },
   {
    "at": "2026-12-17T03:20+07:00",
+   "holidays": [],
+   "missing": [],
+   "targets": [],
+   "written": []
+  },
+  {
+   "at": "2026-12-17T05:47+07:00",
    "holidays": [],
    "missing": [],
    "targets": [],
