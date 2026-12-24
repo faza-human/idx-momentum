@@ -1588,13 +1588,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-25T07:09+07:00",
-   "holidays": [],
-   "missing": [],
-   "targets": [],
-   "written": []
-  },
-  {
    "at": "2026-11-26T02:56+07:00",
    "holidays": [],
    "missing": [],
@@ -2089,6 +2082,25 @@
    "holidays": [],
    "missing": [],
    "targets": [],
+   "written": []
+  },
+  {
+   "at": "2026-12-25T00:16+07:00",
+   "holidays": [],
+   "missing": [
+    {
+     "date": "2026-12-24",
+     "probable_holiday": false,
+     "tried": [
+      "idx: https://www.idx.co.id/primary/TradingSummary/GetStockSummary -> HTTP 403",
+      "imq21: https://imq21.com/daftar-saham -> HTTP 403",
+      "yahoo: kosong"
+     ]
+    }
+   ],
+   "targets": [
+    "2026-12-24"
+   ],
    "written": []
   }
  ]
