@@ -1626,13 +1626,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-03T20:33+07:00",
-   "holidays": [],
-   "missing": [],
-   "targets": [],
-   "written": []
-  },
-  {
    "at": "2026-12-04T00:32+07:00",
    "holidays": [],
    "missing": [],
@@ -2251,6 +2244,27 @@
   },
   {
    "at": "2027-01-01T01:51+07:00",
+   "holidays": [],
+   "missing": [
+    {
+     "date": "2026-12-31",
+     "probable_holiday": false,
+     "tried": [
+      "idx: https://www.idx.co.id/primary/TradingSummary/GetStockSummary -> HTTP 403",
+      "imq21: kosong",
+      "yahoo: kosong"
+     ]
+    }
+   ],
+   "targets": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31"
+   ],
+   "written": []
+  },
+  {
+   "at": "2027-01-01T04:35+07:00",
    "holidays": [],
    "missing": [
     {
