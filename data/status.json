@@ -1626,13 +1626,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-04T00:32+07:00",
-   "holidays": [],
-   "missing": [],
-   "targets": [],
-   "written": []
-  },
-  {
    "at": "2026-12-05T02:03+07:00",
    "holidays": [],
    "missing": [],
@@ -2281,6 +2274,37 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-31"
+   ],
+   "written": []
+  },
+  {
+   "at": "2027-01-02T01:13+07:00",
+   "holidays": [],
+   "missing": [
+    {
+     "date": "2026-12-31",
+     "probable_holiday": false,
+     "tried": [
+      "idx: https://www.idx.co.id/primary/TradingSummary/GetStockSummary -> HTTP 403",
+      "imq21: https://imq21.com/daftar-saham -> Timeout: Failed to perform, curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "yahoo: kosong"
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "probable_holiday": false,
+     "tried": [
+      "idx: https://www.idx.co.id/primary/TradingSummary/GetStockSummary -> HTTP 403",
+      "imq21: https://imq21.com/daftar-saham -> Timeout: Failed to perform, curl: (28) Operation timed out after 25000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "yahoo: kosong"
+     ]
+    }
+   ],
+   "targets": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01"
    ],
    "written": []
   }
